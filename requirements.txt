@@ -6,3 +6,9 @@ plotly
 bokeh
 stream-lit
 scikit-learn
+tensorflow
+django
+keras 
+flask
+pytorch
+djangorestframework
